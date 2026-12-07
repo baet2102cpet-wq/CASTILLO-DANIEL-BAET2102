@@ -2,12 +2,17 @@
 #BAET 2102
 #NAME REVERSER
 
-names = []
+entered_names = []
 
-for number in range(5):
-    name = input("Enter name " + str(number + 1) + ": ")
-    names.append(name)
+index = 1
+while index <= 5:
+    person = input(f"Enter name {index}: ")
+    entered_names.append(person)
+    index += 1
 
-print("Names in reverse order:", names[::-1])
-print("Names in alphabetical order:", sorted(names))
-print("Original list (unchanged):", names)
+backwards_names = list(reversed(entered_names))
+alphabetical_names = sorted(entered_names)
+
+print("Names in reverse order:", backwards_names)
+print("Names in alphabetical order:", alphabetical_names)
+print("Original list (unchanged):", entered_names)
