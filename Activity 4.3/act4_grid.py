@@ -2,16 +2,23 @@
 #BAET 2102
 #MULTIPLICATION GRID
 
-while True:
+size = 0
+
+while size < 1 or size > 10:
     try:
         size = int(input("Size: "))
-        if 1 <= size <= 10:
-            break
-        print("Please enter a size from 1 to 10.")
+        if size < 1 or size > 10:
+            print("Please enter a size from 1 to 10.")
     except ValueError:
         print("Invalid input. Please enter an integer from 1 to 10.")
+        size = 0
 
-for row in range(1, size + 1):
-    for column in range(1, size + 1):
-        print(format(row * column, "4d"), end="")
-    print()
+row = 1
+while row <= size:
+    line = ""
+    column = 1
+    while column <= size:
+        line += f"{row * column:4d}"
+        column += 1
+    print(line)
+    row += 1
