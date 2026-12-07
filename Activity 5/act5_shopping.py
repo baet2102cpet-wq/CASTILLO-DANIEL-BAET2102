@@ -2,12 +2,13 @@
 #BAET 2102
 #SHOPPING LIST MANAGER
 
-shopping_list = ["rice", "eggs", "milk"]
+items_to_buy = ["rice", "eggs", "milk"]
 
-shopping_list.append("bread")
-shopping_list.append("apples")
+items_to_buy.extend(["bread", "apples"])
+milk_position = items_to_buy.index("milk")
+del items_to_buy[milk_position]
 
-shopping_list.remove("milk")
+remaining_items = len(items_to_buy)
 
-print("Final shopping list:", shopping_list)
-print("Number of items left:", len(shopping_list))
+print("Final shopping list:", items_to_buy)
+print("Number of items left:", remaining_items)
