@@ -3,11 +3,8 @@
 #EVEN NUMBERS FILTER
 
 numbers = [12, 7, 9, 4, 15, 22, 31, 18, 6, 11]
-even_numbers = []
 
-for number in numbers:
-    if number % 2 == 0:
-        even_numbers.append(number)
+even_numbers = [value for value in numbers if value % 2 == 0]
 
 print("Original list:", numbers)
 print("Even numbers:", even_numbers)
