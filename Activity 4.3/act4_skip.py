@@ -3,13 +3,11 @@
 #SKIP THE THREES
 
 total = 0
+values = range(1, 51)
 
-for number in range(1, 51):
-    if number % 3 == 0:
-        continue
+for value in values:
+    if value % 3 != 0:
+        print(value, end=" ")
+        total += value
 
-    print(number, end=" ")
-    total = total + number
-
-print()
-print("Sum:", total)
+print("\nSum:", total)
