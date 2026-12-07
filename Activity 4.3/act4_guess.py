@@ -2,17 +2,18 @@
 #BAET 2102
 #GUESSING GAME
 
-secret_number = 27
-tries = 0
+target = 27
+attempt_count = 0
+solved = False
 
-while True:
+while not solved:
     guess = int(input("Guess: "))
-    tries = tries + 1
+    attempt_count += 1
 
-    if guess > secret_number:
-        print("Too high")
-    elif guess < secret_number:
+    if guess == target:
+        solved = True
+        print("Correct! You got it in", attempt_count, "tries.")
+    elif guess < target:
         print("Too low")
     else:
-        print("Correct! You got it in", tries, "tries.")
-        break
+        print("Too high")
