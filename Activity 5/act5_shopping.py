@@ -2,11 +2,11 @@
 #BAET 2102
 #SHOPPING LIST MANAGER
 
-items_to_buy = ["rice", "eggs", "milk"]
+items_to_buy = ["cereal", "yogurt", "tomatoes"]
 
-items_to_buy.extend(["bread", "apples"])
-milk_position = items_to_buy.index("milk")
-del items_to_buy[milk_position]
+items_to_buy.extend(["chicken", "potatoes"])
+remove_position = items_to_buy.index("yogurt")
+del items_to_buy[remove_position]
 
 remaining_items = len(items_to_buy)
 
